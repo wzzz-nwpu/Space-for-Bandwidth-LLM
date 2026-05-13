@@ -1,0 +1,4 @@
+.venv
+experiments/
+__pycache__/
+.scalafmt.conf
